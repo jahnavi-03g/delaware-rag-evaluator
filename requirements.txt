@@ -1,6 +1,7 @@
-streamlit
-python-dotenv
+gradio
 llama-index
 llama-index-embeddings-huggingface
+llama-index-llms-google-genai
 sentence-transformers
 pypdf
+python-dotenv
