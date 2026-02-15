@@ -1,0 +1,6 @@
+streamlit
+python-dotenv
+llama-index
+llama-index-embeddings-huggingface
+sentence-transformers
+pypdf

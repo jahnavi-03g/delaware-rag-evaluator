@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+env/
+
+# Vector storage
+storage/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large files
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
